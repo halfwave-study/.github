@@ -7,6 +7,7 @@ Free study material for people who learn radio, electronics and PLC programming,
 | | |
 | --- | --- |
 | [Find the fault](https://halfwave-study.github.io/plc/find-the-fault/) | A daily puzzle: one ladder diagram, one mistake |
+| [Rungtown](https://halfwave-study.itch.io/rungtown) | A free puzzle game: nine machines go wrong, you change the wires |
 | [Can AI write Structured Text?](https://halfwave-study.github.io/plc/ai-exam/) | 100 PLC tasks for three AI models, with all results |
 | [General Class Question Pool 2027-2031](https://github.com/halfwave-study/general-class-question-pool-2027) | What changes in the US ham radio General exam on July 1, 2027. All 415 questions to read, as flash cards and as data |
 | [PLC Programming Examples with Solutions](https://github.com/halfwave-study/plc-programming-examples) | Ten solved programs in Structured Text, nine of them as ladder diagrams too |
